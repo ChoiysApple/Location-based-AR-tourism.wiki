@@ -6,12 +6,10 @@
 
 ## System Function
 ### AR photo booth
-// classification
-// assets
+// classification, assets
 
 ### Map Service
-// t map api
-// 4square
+// t map api, 4square
 
 ### Course system
 // t map api
