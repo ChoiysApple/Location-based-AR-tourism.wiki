@@ -7,7 +7,7 @@ Welcome to the Location-based-AR-tourism wiki!
 4. [Starting Guide](https://github.com/ChoiysApple/Location-based-AR-tourism/wiki/4.-Starting-Guide)
 5. [API Documentation](https://github.com/ChoiysApple/Location-based-AR-tourism/wiki/5.-API-Documentation)
 
-   [ [Appendix 1] ARCore ](https://github.com/ChoiysApple/Location-based-AR-tourism/wiki/%5B-Appendix---1-%5D-ARCore)
+   [ [Appendix 1] ARCore ](https://github.com/ChoiysApple/Location-based-AR-tourism/wiki/%5BAppendix-1%5D-ARCore)
 
    [ [Appendix 2] MobileNet](https://github.com/ChoiysApple/Location-based-AR-tourism/wiki/%5BAppendix-2%5D-MobileNet)
 
