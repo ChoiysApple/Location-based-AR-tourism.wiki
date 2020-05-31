@@ -1,4 +1,4 @@
-reference : https://developers.google.com/sceneform/develop/getting-started
+Reference : https://developers.google.com/sceneform/develop/getting-started
 
 ## ARCore
 // Introduction
@@ -22,7 +22,7 @@ defaultConfig {
         // Sceneform requires minSdkVersion >= 24.
         minSdkVersion 24
         …
-    }
+}
 
 dependencies {
     …
@@ -51,20 +51,108 @@ dependencies {
 > * **[Click](https://github.com/ChoiysApple/Location-based-AR-tourism/wiki/5.-API-Documentation)** (bottom document)
 
 
-**4-2. Set build.gradle(app)**
+> **4-2. Set build.gradle(app)**
+> ```
+> apply plugin: 'com.google.ar.sceneform.plugin'
+>
+> sceneform.asset('sampledata/models/andy.obj', // src asset path
+>                 'default',                    
+>                 'sampledata/models/andy.sfa', // .sfa path
+>                 'src/main/res/raw/andy') // .sfb path
 
-```
-apply plugin: 'com.google.ar.sceneform.plugin'
-
-sceneform.asset('sampledata/models/andy.obj', // src asset path
-                 'default',                    
-                 'sampledata/models/andy.sfa', // .sfa path
-                 'src/main/res/raw/andy') // .sfb path
-```
 
 **5. Set xml and java file**
 
 **<HelloSceneformActivity.java>**
 
 > **5.1 Create AR fragment and imageview object**
+> ```
+> arFragment = (ArFragment) getSupportFragmentManager().findFragmentById(R.id.ux_fragment);
+>
+> iv[0] = (ImageView) findViewById(R.id.andy); /* asset preview image */
 
+> **5.2 Set arrayView**
+> ```
+> private void setArrayView() {
+>        arrayView = iv; /* set imageview array */
+> }
+
+> **5.3 Set click listener**
+> ```
+> private void setClickListener() {
+>        if(arrayView.length != 0) {
+>            for (int i = 0; i < arrayView.length; i++) {
+>                arrayView[i].setOnClickListener(this);
+>            }
+>        }
+> }
+
+> **5.4 Set up model**
+> ```
+> ModelRenderable andyRenderable;
+> 
+> ModelRenderable.builder()
+>                .setSource(this, R.raw.andy)
+>                .build()
+>                .thenAccept(renderable -> andyRenderable = renderable)
+>                .exceptionally(
+>                        throwable -> {
+>                            Toast toast =
+>                                    Toast.makeText(this, "Unable to load renderable", Toast.LENGTH_LONG);
+>                            toast.setGravity(Gravity.CENTER, 0, 0);
+>                            toast.show();
+>                            return null;
+>                        });
+
+> **5.5 Create model**
+> ```
+> int selected = 1;
+>
+> private void createModel(AnchorNode anchorNode, int selected) {
+>        if (selected == 2) {
+>            TransformableNode andy = new TransformableNode(arFragment.getTransformationSystem());
+>            andy.setParent(anchorNode);
+>            andy.setRenderable(andyRenderable);
+>            andy.select();
+>        }
+>        …
+> }
+
+> **5.6 Set fragment listener**
+> ```
+> arFragment.setOnTapArPlaneListener(
+>            (HitResult hitResult, Plane plane, MotionEvent motionEvent) -> {
+>                 Anchor anchor = hitResult.createAnchor();
+>                 AnchorNode anchorNode = new AnchorNode(anchor);
+>                 anchorNode.setParent(arFragment.getArSceneView().getScene());
+>
+>                 createModel(anchorNode, selected);
+>            });
+
+> **5.7 ImageView onClick method - set selected number**
+> ```
+> @Override
+> public void onClick(View view) {
+>        if(view.getId() == R.id.andy)
+>               selected = 2;
+> ...
+> }
+
+**<activity_ux.xml>**
+```
+<fragment
+      android:name="com.marchengraffiti.nearism.nearism.ar.WritingArFragment"
+      android:id="@+id/ux_fragment"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"/>
+
+<include layout="@layout/bottomsheet_ar"></include>
+```
+
+**<bottomsheet_ar.xml>**
+```
+<ImageView
+      android:id="@+id/andy"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content" />
+```
