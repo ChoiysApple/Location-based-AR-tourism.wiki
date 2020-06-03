@@ -29,6 +29,7 @@ dependencies {
     implementation 'com.google.ar:core:1.15.0'
     implementation 'com.google.ar.sceneform.ux:sceneform-ux:1.15.0'
     implementation 'com.google.ar.sceneform:core:1.15.0'
+    classpath 'com.google.ar.sceneform:plugin:1.15.0'
 }
 ```
 
@@ -48,8 +49,15 @@ dependencies {
 **4. Import 3D assets and create renderables**
 
 > **4-1. Import 3D assets**
-> * **[Click](https://github.com/ChoiysApple/Location-based-AR-tourism/wiki/5.-API-Documentation)** (bottom document)
-
+> ```
+> 1. Put the .fbx file in the sampledata/models directory
+> 2. Right-click on the .fbx file to add
+> 3. Select Import Sceneform Asset
+> 4. Path setting for .sfa and .sfb
+>    .sfa: default setting (in sampledata directory)
+>    .sfb: set below src/main/res/raw
+> ```
+> ![image](https://user-images.githubusercontent.com/44629736/83625591-25403680-a5cf-11ea-8ed8-6e073e5f576d.png)
 
 > **4-2. Set build.gradle(app)**
 > ```
