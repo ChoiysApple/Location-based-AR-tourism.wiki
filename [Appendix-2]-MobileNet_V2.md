@@ -1,7 +1,9 @@
 Reference : https://github.com/tensorflow/models/tree/master/research/slim/nets/mobilenet
 
-## MobileNet
+## MobileNet V2
+// Introduction
 
+## Porting MobileNet V2
 **1. Install tensorflow**
 
 ```
@@ -9,7 +11,7 @@ $ git clone https://github.com/tensorflow/tensorflow
 ```
 
 
-**2. Download MobileNet_v2**
+**2. Download MobileNet_V2**
 ```
 $ wget https://github.com/tensorflow/models/blob/master/research/slim/nets/mobilenet/mobilenet_v2.py
 ```
