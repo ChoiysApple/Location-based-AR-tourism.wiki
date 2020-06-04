@@ -13,4 +13,6 @@ $ git clone https://github.com/tensorflow/tensorflow
 $ wget https://github.com/tensorflow/models/blob/master/research/slim/nets/mobilenet/mobilenet_v2.py
 ```
 **3. Next, update more than 4 versions of NDK to build C++ Native Code.**
+
+**4.Place the two files 'label.txt' and 'lite pre-preserved' models in "tensorflow/contrib/lite/java/demo/app/src/main/assets/" and build the APK.**
 ## Tensorflow Lite
