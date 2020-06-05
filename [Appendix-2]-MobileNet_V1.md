@@ -1,7 +1,7 @@
 Reference : https://github.com/tensorflow/models/tree/master/research/slim/nets/mobilenet
 
 ## MobileNet V1
-Mobilenet is a fast and light model suitable for use in mobile environments. MobileNet is a CNN([Convolutional Neural Networks](https://cs231n.github.io/convolutional-networks/)) architecture designed for use in places where computer performance is limited or battery performance is important.
+Mobilenet is a fast and light classification model that suitable for use in mobile environments. MobileNet is a CNN([Convolutional Neural Networks](https://cs231n.github.io/convolutional-networks/)) architecture designed for use in places where computer performance is limited or battery performance is important.
 
 ## Porting MobileNet V1
 **1. Install tensorflow**
