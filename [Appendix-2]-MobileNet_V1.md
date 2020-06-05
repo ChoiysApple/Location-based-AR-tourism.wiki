@@ -13,7 +13,7 @@ $ git clone https://github.com/tensorflow/tensorflow
 
 **2. Download MobileNet_V1**
 ```
-$ wget https://github.com/tensorflow/models/blob/master/research/slim/nets/mobilenet/mobilenet_v2.py
+$ wget https://github.com/tensorflow/models/blob/master/research/slim/nets/mobilenet/mobilenet_v1.py
 ```
 
 
