@@ -3,10 +3,12 @@ Reference : https://developers.google.com/sceneform/develop/getting-started
 ## ARCore
 ARCore is a software development kit developed by Google to create augmented reality applications. We used Android sdk, and among the features provided by ARCore, we used asset settings, plane finding, and augmented images.
 
-1. Asset setting and plane detection
+**1. Asset setting and plane detection**
+
 With ARCore's plane detection function, it automatically finds the plane to place the asset on the camera screen. When the plane is found, the sceneform library is used to place the 3d asset into the recognized plane, and when the user takes a picture, the photo is saved with the asset. This is included in the description of the use of the sceneform library on the Google Developer web page and in the documentation at the bottom of this wiki page.
 
-2. Augmented image
+**2. Augmented image**
+
 ARCore provides a library that recognizes 2d images and converts them into 3d forms. However, since we would recognize the map image, we thought there was a limit to showing it in 3d, so we used a video fragment instead of a 3d image. Using this, it is possible to detect a pre-stored image and play a video linked to the image.
 
 ###
