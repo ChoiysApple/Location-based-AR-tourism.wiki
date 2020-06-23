@@ -1,8 +1,64 @@
 ## Firebase
-// Introduction
+Firebase Realtime Database is a cloud hosting database. Data is stored in JSON and synchronized in real time to all connected clients. Developing cross-platform apps with iOS, Android, and JavaScript SDKs ensures that all clients share one real-time database instance and receive the latest data with automatic updates. Firebase Realtime Database Security Rules, a flexible expression-based rules language provided by Realtime Database, allows you to define the structure of your data and the conditions under which it can be read from or written to. Developers can integrate with Firebase Authentication to define users' access to and access to data. The real-time database is a NoSQL database, and is designed around the execution speed of the job, so you can build an excellent real-time environment that can be used comfortably and smoothly by millions of users in real time.
 
 ## Add Firebase to your Android project
-// Contents
+1. Connect to firebase console homepage
+https://console.firebase.google.com/
+
+2. Select 'Add Project'
+
+![image](https://user-images.githubusercontent.com/44629736/85352927-14397400-b542-11ea-8757-e76e1a9d2d44.png)
+
+3. After entering the project name, click the Next button to create the project
+
+4. Click'Get started by adding an app' - select Android
+
+![image](https://user-images.githubusercontent.com/44629736/85352895-f9ff9600-b541-11ea-9d39-31468450a689.png)
+
+5. Enter the package name, app nickname, and SHA-1 of the app to be registered.
+
+![image](https://user-images.githubusercontent.com/44629736/85352976-2fa47f00-b542-11ea-9ce4-dfe12b5ed3cf.png)
+
+6. Download google-services.json file, and put the file in the path (Project - App) described on the screen.
+
+![image](https://user-images.githubusercontent.com/44629736/85353017-464ad600-b542-11ea-9bb8-1e3501a281ec.png)
+
+7. Set build.gradle(Project)
+```
+buildscript {
+    
+    repositories {
+        google()
+        jcenter()
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:3.5.3'
+        classpath 'com.google.gms:google-services:4.3.3'
+        // NOTE: Do not place your application dependencies here; they belong
+        // in the individual module build.gradle files
+    }
+}
+```
+
+8. Set build.gradle(App), then Sync
+```
+apply plugin: 'com.android.application'
+apply plugin: 'com.google.gms.google-services'
+    
+dependencies {
+   ...
+        
+    implementation 'com.google.firebase:firebase-database:19.2.0'
+    implementation 'com.google.firebase:firebase-auth:19.1.0'
+    implementation 'com.google.firebase:firebase-core:17.2.1'
+}
+```
+
+9. Select 'Tools - Firebase', then click 'Realtime Database - Save and retrieve data'
+
+10. Check if both 1 and 2 are connected.
+
+![image](https://user-images.githubusercontent.com/44629736/85352773-af7e1980-b541-11ea-9ec7-9a9be7844d20.png)
 
 ## Using firebase data for maps
 
