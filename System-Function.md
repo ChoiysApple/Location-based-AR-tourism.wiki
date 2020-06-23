@@ -16,16 +16,19 @@ After processing the data like this, we store the data in firebase. Information 
 
 
 ### Map Service
-This app provide various tour information on Google Map
+This app provide various tour information on T Map
+
+![course](https://pbs.twimg.com/media/EbNXRJnVAAE7mmL?format=jpg&name=large)
 
 With TourAPI, this application show location information of these spots. When user tap its ping, name of location displayed above the ping.
 1. Tourist spots/landmarks
 2. Hotel/Food/Cafe
 
-[Firebase](https://firebase.google.com/) is used as backend. Tourist spot data(JSON) from TourAPI are uploaded to Firebase database. Using Google map, application get tourist spots near current location and displayed as red ping. Hotel/Food/Cafe location displaying function works as same as tourist spots displaying, but data are from [Foursquare](https://developer.foursquare.com/) API. To distinguish these categorized pings, they have different color. 
+[Firebase](https://firebase.google.com/) is used as backend. Tourist spot data(JSON) from TourAPI are uploaded to Firebase database. Using T
+ map, application get tourist spots near current location and displayed as red ping. Hotel/Food/Cafe location displaying function works as same as tourist spots displaying, but data are from [Foursquare](https://developer.foursquare.com/) API. To distinguish these categorized pings, they have different color. 
 Hotel/Food/Cafe information is hidden in bottom navigation view because those information should not interrupt the tourists spots information, the main feature of this application. Hotel/Food/Cafe ping can be turned on or off when button in bottom navigation tapped. 
 
 
 ### Course system
-Course feature suggest various touring course provided by Korea Tourism Organization. These touring course data are also from TourAPI uploaded in Firebase DB. Course feature display not only what tourist spots are included in the course but also navigation guide on Google Map. By using Google Map API, application display which route user should follow to complete the course. Navigation guide are displayed as red line following locations of each tourist spots from start to end. 
+Course feature suggest various touring course provided by Korea Tourism Organization. These touring course data are also from TourAPI uploaded in Firebase DB. Course feature display not only what tourist spots are included in the course but also navigation guide on T Map. By using T Map API, application display which route user should follow to complete the course. Navigation guide are displayed as red line following locations of each tourist spots from start to end. 
 User can also create their own course data and share with other users. When user want to create their own course, they can create one. User can select multiple tourist spots among the spots in TourAPI. When user finish creating course, course data uploaded to Firebase  course database. Then, user can find the course they created in course list.      
