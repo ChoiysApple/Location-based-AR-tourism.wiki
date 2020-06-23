@@ -18,7 +18,7 @@ After processing the data like this, we store the data in firebase. Information 
 ### Map Service
 This app provide various tour information on T Map
 
-![course](https://pbs.twimg.com/media/EbNXRJnVAAE7mmL?format=jpg&name=large)
+![course](https://pbs.twimg.com/media/EbNXRJnVAAE7mmL?format=jpg&name=large){: width="30%" height="30%"}
 
 With TourAPI, this application show location information of these spots. When user tap its ping, name of location displayed above the ping.
 1. Tourist spots/landmarks
