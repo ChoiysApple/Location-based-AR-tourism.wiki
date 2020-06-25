@@ -29,11 +29,15 @@ When many people go on trips, they often look for tourist attractions, restauran
 **3-1. Course list**
 * Show course list
 * Show course detail information
-* Course navigation
 
-![course](https://user-images.githubusercontent.com/44629736/85520470-ef2a2b80-b63d-11ea-9ee7-1327e5832157.png)
+![image](https://user-images.githubusercontent.com/44629736/85744074-8f1bae00-b73f-11ea-8cc1-bb39b16e1376.png)
 
-**3-2. Add course**
+**3-2. Course Navigation**
+* Provide course navigation
+
+![courseNavi](https://user-images.githubusercontent.com/44629736/85743870-62679680-b73f-11ea-8ddb-80dec9a1c9d8.png)
+
+**3-3. Add course**
 * Add course by user
 * Select tourist attractions and edit course name
 
@@ -49,9 +53,9 @@ When many people go on trips, they often look for tourist attractions, restauran
 * Click to move to the location 
 * Provide detailed place information 
 
-![image](https://user-images.githubusercontent.com/44629736/85520705-3ca69880-b63e-11ea-9f35-8aab59a9ebd8.png)
+![image](https://user-images.githubusercontent.com/44629736/85744405-d5710d00-b73f-11ea-8e11-bab220148769.png)
 
 **4-2. Nearby places**
 * Mark nearby cafes, restaurants and hotels
 
-![image](https://user-images.githubusercontent.com/44629736/85520558-0b2dcd00-b63e-11ea-8307-f545c803b5f4.png)
+![image](https://user-images.githubusercontent.com/44629736/85745194-79f34f00-b740-11ea-97ab-2b486b054536.png)
