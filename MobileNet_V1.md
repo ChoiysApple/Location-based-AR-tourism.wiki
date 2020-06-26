@@ -7,7 +7,7 @@ MobileNet : Efficient Convolutional Neural Networks for Mobile Vision Applicatio
 Mobilenet is a fast and light classification model that suitable for use in mobile environments. MobileNet is a CNN([Convolutional Neural Networks](https://cs231n.github.io/convolutional-networks/)) architecture designed for use in places where computer performance is limited or battery performance is important.        
 
 Depthwise Separable Convolution is used to reduce the model size and complexity. It is particularly useful for mobile and embedded vision applications.
-![1_aj1Ef3zcJy2Rlct3Z7oPHQ](https://user-images.githubusercontent.com/34884287/85852205-17a35880-b7eb-11ea-8a75-8dea1ed70490.png | width=100)
+![1_aj1Ef3zcJy2Rlct3Z7oPHQ](https://user-images.githubusercontent.com/34884287/85852205-17a35880-b7eb-11ea-8a75-8dea1ed70490.png =250x250)
 
 **1. Depthwise Separable Convolution**    
 
