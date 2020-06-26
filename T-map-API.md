@@ -82,3 +82,5 @@ try {
 ### Link With T Map Application
 
 ```
+TMapTapi tmaptapi = new TMapTapi(this);
+```
