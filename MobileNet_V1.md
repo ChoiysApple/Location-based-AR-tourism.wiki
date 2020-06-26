@@ -3,7 +3,10 @@ Reference : https://github.com/tensorflow/models/tree/master/research/slim/nets/
 ## MobileNet V1
 * MobileNet : Efficient Convolutional Neural Networks for Mobile Vision Applications      
 
+
+
 * Mobilenet is a fast and light classification model that suitable for use in mobile environments. MobileNet is a CNN([Convolutional Neural Networks](https://cs231n.github.io/convolutional-networks/)) architecture designed for use in places where computer performance is limited or battery performance is important.         
+
 
 
 * Depthwise Separable Convolution Efficiency Comparison
