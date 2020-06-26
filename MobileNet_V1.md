@@ -5,6 +5,7 @@ Reference : https://github.com/tensorflow/models/tree/master/research/slim/nets/
 
 Mobilenet is a fast and light classification model that suitable for use in mobile environments. MobileNet is a CNN([Convolutional Neural Networks](https://cs231n.github.io/convolutional-networks/)) architecture designed for use in places where computer performance is limited or battery performance is important.         
 
+![imagenet_accuracy](https://user-images.githubusercontent.com/34884287/85850407-b4fc8d80-b7e7-11ea-85a2-0d836a79fa72.png)
 
 * * *
 
