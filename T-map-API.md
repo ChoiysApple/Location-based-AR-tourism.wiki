@@ -83,4 +83,11 @@ try {
 
 ```
 TMapTapi tmaptapi = new TMapTapi(this);
+
+HashMap pathInfo = new HashMap();
+                pathInfo.put("rGoName", nameList[0]);
+                pathInfo.put("rGoX", String.valueOf(lngList[0]));
+                pathInfo.put("rGoY", String.valueOf(latList[0]));
+
+tmaptapi.invokeRoute(pathInfo);
 ```
