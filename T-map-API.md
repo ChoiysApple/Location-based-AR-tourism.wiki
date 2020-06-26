@@ -50,7 +50,7 @@ linearLayoutTmap.addView( tMapView );
 
 ### Setting center point and marker
 java
-'''
+```
 // Center point
 tMapView.setCenterPoint(126.988205, 37.551135);
 
@@ -59,7 +59,7 @@ TMapMarkerItem markerItem1 = new TMapMarkerItem();
 markerItem1.setTMapPoint( TMapPoint(37.570841, 126.985302) ); // Set coordinate
 markerItem1.setName("SKT Tower"); // Marker Title
 tMapView.addMarkerItem("markerItem1", markerItem1); // Place Marker on Map
-'''
+```
 
 ### Draw route on map
 After you obtain a path using the findPathData function of the TMapData object, you can use TMapPolyLine to draw the path easily.
