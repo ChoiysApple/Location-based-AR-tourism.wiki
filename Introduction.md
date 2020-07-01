@@ -50,6 +50,7 @@ It also provides augmented video function. When you look at a photo, such as a g
 ![image](https://pbs.twimg.com/media/Eb1SYusUcAAMvGl?format=jpg&name=medium)
 
 
+## Marketing plan
 ### 1. AR App Market is Growing 
  Want to Register Travel-Related AR Apps on Google Play
 
